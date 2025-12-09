@@ -1,0 +1,617 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'inconsolata', monospace;
+}
+
+:root {
+  --Neutral-0: hsl(0, 0%, 100%);
+  --Neutral-300: hsl(252, 6%, 83%);
+  --Neutral-500: hsl(245, 15%, 58%);
+  --Neutral-700: hsl(245, 19%, 35%);
+  --Neutral-900: hsl(248, 70%, 10%);
+
+  --Orange-500: hsl(7, 88%, 67%);
+  --Orange-700: hsl(7, 71%, 60%);
+
+  --Gradient-500: hsl(7, 86%, 67%) to hsl(0, 0%, 100%);
+}
+p,
+h1 {
+  text-align: center;
+  word-spacing: 0.3rem;
+}
+
+body {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  gap: 3rem;
+  padding: 1rem;
+}
+.logo {
+  width: 10rem;
+}
+body > :nth-child(1) {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -4;
+  width: 100%;
+  height: 100vh;
+}
+body > :nth-child(2) {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -4;
+  width: 100%;
+}
+body > :nth-child(3) {
+  position: absolute;
+  bottom: -4rem;
+  left: 0rem;
+  z-index: -3;
+  width: 40%;
+}
+body > :nth-child(4) {
+  position: absolute;
+  top: 2rem;
+  right: 0rem;
+  z-index: 1;
+  width: 40%;
+}
+body > :nth-child(5) {
+  position: absolute;
+  top: 1rem;
+  width: 10rem;
+}
+body > :nth-child(6) {
+  display: none;
+  position: absolute;
+  top: 2rem;
+  right: 0rem;
+  z-index: 1;
+  width: 40%;
+}
+body > :nth-child(7) {
+  display: none;
+  position: absolute;
+  top: 2rem;
+  left: 0;
+  z-index: 1;
+  width: 10rem;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 30vw;
+  margin: 1rem auto 0 auto;
+  gap: 1rem;
+}
+.container :nth-child(1){
+  color: var(--Neutral-300);
+}
+.imgContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 7rem;
+  border-radius: 0.7rem;
+  gap: 1rem;
+  border: 1.4px dashed white;
+  padding: 0.5rem;
+  background-color: var(--Neutral-900);
+  cursor: pointer;
+}
+.imgContainer:hover {
+  background-color: var(--Neutral-700);
+}
+.info {
+  display: flex;
+  align-items: center;
+  font-size: 0.6rem;
+  gap: 0.3rem;
+  color: hsl(252, 6%, 83%);
+}
+input {
+  height: 4rem;
+  margin-bottom: 1.6rem;
+  padding: 0.8rem;
+  border-radius: 0.7rem;
+  color: white;
+  border: 1px solid white;
+  background-color: transparent;
+  cursor: pointer;
+}
+input:hover {
+  background-color: var(--Neutral-700);
+}
+#info2 {
+  display: none;
+  gap: 0.5rem;
+  font-size: 0.6rem;
+  color: rgb(230, 113, 59);
+}
+#errorEmail {
+  display: none;
+  position: absolute;
+  top: 48.3rem;
+  gap: 0.5rem;
+  color: rgb(230, 113, 59);
+
+  font-size: 1rem;
+}
+#btn {
+  height: 4rem;
+  border-radius: 0.7rem;
+  background-color: hsl(7, 71%, 60%, 2);
+  cursor: pointer;
+  margin-bottom: 2rem;
+}
+
+.ticket {
+  background-image: url(images/pattern-ticket.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 35rem;
+  height: 20rem;
+  position: relative;
+  overflow: hidden;
+  margin: 2rem auto;
+}
+.ticket > :nth-child(1) {
+  position: absolute;
+  width: 14rem;
+  top: 1rem;
+  left: 2rem;
+}
+.ticket > :nth-child(2) {
+  position: absolute;
+  top: 3.4rem;
+  left: 4.9rem;
+  font-size: 1rem;
+}
+.ticket > :nth-child(3) {
+  position: absolute;
+  top: 9rem;
+  left: 1.6rem;
+  width: 6rem;
+  border-radius: 0.5rem;
+}
+.ticket > :nth-child(4) {
+  position: absolute;
+  top: 9.9rem;
+  left: 8.5rem;
+  font-weight: 300;
+}
+.ticket > :nth-child(5) {
+  position: absolute;
+  top: 12rem;
+  left: 8.5rem;
+  width: 1rem;
+  border-radius: 0.5rem;
+}
+.ticket > :nth-child(6) {
+  position: absolute;
+  top: 12rem;
+  left: 10rem;
+  font-size: 1rem;
+}
+.ticket > :nth-child(7) {
+  position: absolute;
+  top: 7rem;
+  right: 0rem;
+  transform: rotate(90deg);
+  color: hsl(245, 15%, 58%);
+  font-size: 2rem;
+}
+.btns {
+  display: none;
+  gap: 1rem;
+}
+
+#change,
+#remove {
+  color: hsl(252, 6%, 83%);
+  padding: 0.4rem;
+  background-color: #4e4b4b64;
+  border: none;
+  border-radius: 5px;
+}
+#change,
+#remove :focus {
+  text-decoration: underline;
+}
+#paraDrag {
+  color: var(--Neutral-300);
+}
+#placeUserFullName1 {
+  margin-top: 1.5rem;
+}
+#display1 {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 65%;
+}
+#display1 > :nth-child(2) {
+  color: var(--Neutral-500);
+  margin-top: 2rem;
+}
+#display1 > :nth-child(1) {
+  color: hsl(252, 6%, 83%);
+  margin-top: 4rem;
+}
+#display2 {
+  display: none;
+  flex-direction: column;
+  gap: 3rem;
+  justify-content: center;
+}
+#placeUserFullName1{
+  font-size: 4rem;
+}
+#placeUserEmail{
+  font-size: 1.6rem;
+}
+
+@media screen and (min-width: 600px) {
+
+  body :nth-child(1){
+    height: 100%;
+  }
+  body >:nth-child(3){
+    width: 50%;
+    bottom: 0;
+  }
+  body > :nth-child(6) {
+    display: none;
+  }
+  #display1{
+    width: 90%;
+    
+  }
+  .container{
+    width: 60%;
+    display: flex;
+    gap: 2rem;
+  }
+  input{
+    height: 2rem;
+    margin: 0;
+  }
+  #errorEmail{
+    top: 48.5rem;
+    font-size: .7rem;
+  }
+  .info{
+    margin-bottom: 2rem;
+  }
+  #display2 {
+  display: none;
+  flex-direction: column;
+  gap: 3rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+#placeUserFullName1{
+  font-size: 2rem;
+}
+#placeUserEmail{
+  font-size: 1rem;
+}
+  .ticket {
+  background-image: url(images/pattern-ticket.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 27rem;
+  height: 20rem;
+  position: relative;
+  overflow: hidden;
+  margin: 2rem auto;
+}
+.ticket > :nth-child(1) {
+  position: absolute;
+  width: 12rem;
+  top: -8rem;
+  left: 2rem;
+}
+.ticket > :nth-child(2) {
+  position: absolute;
+  top: 3rem;
+  left: 4.6rem;
+  font-size: .8rem;
+}
+.ticket > :nth-child(3) {
+  position: absolute;
+  top: 7rem;
+  left: 1.9rem;
+  width: 6rem;
+  border-radius: 0.5rem;
+}
+.ticket > :nth-child(4) {
+  position: absolute;
+  top: 7.4rem;
+  left: 8.5rem;
+  font-weight: 300;
+}
+.ticket > :nth-child(5) {
+  position: absolute;
+  top: 9rem;
+  left: 8.5rem;
+  width: .9rem;
+  border-radius: 0.5rem;
+}
+.ticket > :nth-child(6) {
+  position: absolute;
+  top: 9rem;
+  left: 9.7rem;
+  font-size: .9rem;
+}
+.ticket > :nth-child(7) {
+  position: absolute;
+  top: 5.6rem;
+  right: 0rem;
+  transform: rotate(90deg);
+  color: hsl(245, 15%, 58%);
+  font-size: 1.5rem;
+}
+}
+@media screen and (min-width:1440px) {
+  
+  body{
+    height: 120vh;
+  }
+  .container{
+    width: 40%;
+    height: 50rem;
+  }
+  input{
+    height: 10rem;
+  }
+  .imgContainer{
+    margin: 0;
+  }
+  #btn{
+    height: 20rem;
+  }
+  #errorEmail{
+    top: 62.6rem;
+    font-size: 1rem;
+  }
+  #info2{
+    color:  rgb(230, 113, 59);
+  }
+   .ticket {
+  background-image: url(images/pattern-ticket.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  width: 28rem;
+  height: 30rem;
+  position: relative;
+  overflow: hidden;
+  margin: 2rem auto;
+}
+.ticket > :nth-child(1) {
+
+  position: absolute;
+  width: 12rem;
+  top: -4.3rem;
+  left: 2rem;
+}
+.ticket > :nth-child(2) {
+  position: absolute;
+  top: 3rem;
+  left: 4.6rem;
+  font-size: .8rem;
+}
+.ticket > :nth-child(3) {
+  position: absolute;
+  top: 7rem;
+  left: 1.9rem;
+  width: 6rem;
+  border-radius: 0.5rem;
+}
+.ticket > :nth-child(4) {
+  position: absolute;
+  top: 7.4rem;
+  left: 8.5rem;
+  font-weight: 300;
+}
+.ticket > :nth-child(5) {
+  position: absolute;
+  top: 9rem;
+  left: 8.5rem;
+  width: .9rem;
+  border-radius: 0.5rem;
+}
+.ticket > :nth-child(6) {
+  position: absolute;
+  top: 9rem;
+  left: 9.7rem;
+  font-size: .9rem;
+}
+.ticket > :nth-child(7) {
+  position: absolute;
+  top: 5.6rem;
+  right: 0rem;
+  transform: rotate(90deg);
+  color: hsl(245, 15%, 58%);
+  font-size: 1.5rem;
+}
+}
+@media screen and (max-width: 500px) {
+  body {
+    background-image: url(images/background-mobile.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    gap: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  body > :nth-child(1) {
+    display: none;
+  }
+  body > :nth-child(2) {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -4;
+    width: 100%;
+  }
+  body > :nth-child(3) {
+    display: none;
+    width: 2rem;
+  }
+  body > :nth-child(4) {
+    position: absolute;
+    top: 0.5rem;
+    right: 1rem;
+    z-index: 1;
+    width: 30%;
+  }
+  body > :nth-child(5) {
+    position: absolute;
+    top: 2rem;
+    width: 40%;
+  }
+  body > :nth-child(6) {
+    display: block;
+    width: 40%;
+    position: absolute;
+    top: 60rem;
+    left: 0;
+    z-index: 1;
+  }
+  #display1 {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 23rem;
+  }
+
+  #display1 > :nth-child(1) {
+    color: hsl(252, 6%, 83%);
+    margin-top: 6.9rem;
+  }
+  .container {
+    display: flex;
+    flex-direction: column;
+    width: 80vw;
+
+    margin: 1rem auto 0 auto;
+
+    gap: 1rem;
+  }
+  #info2{
+    font-size: .5rem;
+  }
+  p,
+  h1 {
+    text-align: center;
+    word-spacing: 0.3rem;
+  }
+  input {
+    height: 1.5rem;
+    margin-bottom: 1.6rem;
+    padding: 0.8rem;
+    border-radius: 0.7rem;
+    color: white;
+    border: 1px solid white;
+    background-color: transparent;
+    cursor: pointer;
+  }
+  #errorEmail {
+  display: none;
+  position: absolute;
+  top: 50rem;
+  gap: 0.5rem;
+  color: rgb(230, 113, 59);
+
+  font-size: .7rem;
+}
+#errorEmail img{
+  width: 1rem;
+}
+  #btn {
+    height: 2.9rem;
+    border-radius: 0.7rem;
+    background-color: hsl(7, 71%, 60%, 2);
+    cursor: pointer;
+    margin-bottom: 4rem;
+  }
+  #display2{
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+  #placeUserFullName1{
+  font-size: 2rem;
+}
+#placeUserEmail{
+  font-size: 1rem;
+}
+  .ticket {
+  background-image: url(images/pattern-ticket.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 20rem;
+  height: 20rem;
+  position: relative;
+  overflow: hidden;
+  margin: 2rem auto;
+}
+.ticket > :nth-child(1) {
+  position: absolute;
+  width: 10rem;
+  top: 1rem;
+  left: 1rem;
+}
+.ticket > :nth-child(2) {
+  position: absolute;
+  top: 3rem;
+  left: 3.5rem;
+  font-size: 0.7rem;
+}
+.ticket > :nth-child(3) {
+  position: absolute;
+  top: 4.7rem;
+  left: 0.7rem;
+  width: 4rem;
+  border-radius: 0.5rem;
+}
+.ticket > :nth-child(4) {
+  position: absolute;
+  top: 5.4rem;
+  left: 5.7rem;
+  font-weight: 300;
+}
+.ticket > :nth-child(5) {
+  position: absolute;
+  top: 7.2rem;
+  left: 5.7rem;
+  width: 1rem;
+  border-radius: 0.5rem;
+}
+.ticket > :nth-child(6) {
+  position: absolute;
+  top: 7.2rem;
+  left: 7rem;
+  font-size: 0.8rem;
+}
+.ticket > :nth-child(7) {
+  position: absolute;
+  top: 4rem;
+  right: 0rem;
+  transform: rotate(90deg);
+  color: hsl(245, 15%, 58%);
+  font-size: 1.2rem;
+}
+}

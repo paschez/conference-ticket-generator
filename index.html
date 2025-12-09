@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <img src="images/background-desktop.png">
+    <img src="images/pattern-lines.svg">
+    <img src="images/pattern-squiggly-line-bottom-desktop.svg">
+    <img src="images/pattern-squiggly-line-top.svg">
+    <img class="logo" src="images/logo-full.svg">
+    <img src="images/pattern-squiggly-line-bottom-mobile-tablet.svg">
+    <img src="images/pattern-circle.svg" alt="">
+    <div id="display1">
+    <h1>Your Journey to Coding Conf <br>2025 Starts Here!</h1>
+    <p>Secure your spot at the next year's biggest coding conference.</p>
+    <div class="container">
+         <div>Upload Avatar</div>
+         <div class="imgContainer">
+            <img id="uploadIcon" src="images/icon-upload.svg" >
+            <input type="file" hidden id="imgInput">
+            <img id="preview1" src="" width="50rem" style="border-radius: .5rem;">
+            <p id="paraDrag">Drag and drop or click to upload</p>
+            <div class="btns">
+                <button id="change">Change Image</button>
+                <button id="remove">Remove Image</button>
+            </div>
+           
+             
+            
+         </div>
+          <div class="info">
+                <img src="images/icon-info.svg">
+                <p>Upload your photo (JPG or PNG, max size: 500KB)</p>
+            </div>
+            <div id="info2">
+                <img src="images/icon-info.svg">
+                <p>File too large. Please upload a photo under 500KB</p>
+            </div>
+        
+         <div>Full Name</div>
+            <input id="userFullName"  type="text">
+            <div>Email Address</div>
+            <input id="userEmail" type="email" placeholder="example@email.com">
+            <span id="errorEmail"> <img src="images/icon-info.svg">Please enter a valid email address.</span>
+            <div>GitHub Username</div>
+            <input id="userName" type="text" placeholder="@yourusername">
+            <button id="btn">Generate My Ticket</button>
+    </div>
+    </div>
+
+    <div id="display2">
+        <h1 id="placeUserFullName1">Congrats, Jonatan Kristof! <br> Your ticket is ready.</h1>
+        <p id="placeUserEmail">We've emailed your ticket to <br> and will send updates in <br> the run up to the event.</p>
+        <div class="ticket">
+            <img src="images/logo-full.svg">
+            <p id="placeDate">Jan 31, 2025 / Austin, TX</p>
+            <img id="preview2" src="images/image-avatar.jpg">
+            <h3 id="placeUserFullName2">Jonatan Kristof</h3>
+            <img src="images/icon-github.svg">
+            <p id="placeUserName">@jonatankristof0101</p>
+            <div id="placeTicketNum">#01609</div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
