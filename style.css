@@ -181,7 +181,8 @@ input:hover {
   top: 9rem;
   left: 1.6rem;
   width: 6rem;
-  border-radius: 0.5rem;
+  height: 6rem;
+  border-radius: 0.4rem;
 }
 .ticket > :nth-child(4) {
   position: absolute;
@@ -331,8 +332,9 @@ input:hover {
   position: absolute;
   top: 7rem;
   left: 1.9rem;
-  width: 6rem;
-  border-radius: 0.5rem;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 0.4rem;
 }
 .ticket > :nth-child(4) {
   position: absolute;
@@ -415,8 +417,9 @@ input:hover {
   position: absolute;
   top: 7rem;
   left: 1.9rem;
-  width: 6rem;
-  border-radius: 0.5rem;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 0.4rem;
 }
 .ticket > :nth-child(4) {
   position: absolute;
@@ -585,7 +588,8 @@ input:hover {
   top: 4.7rem;
   left: 0.7rem;
   width: 4rem;
-  border-radius: 0.5rem;
+  height: 4rem;
+  border-radius: 0.4rem;
 }
 .ticket > :nth-child(4) {
   position: absolute;
