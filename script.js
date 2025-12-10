@@ -66,6 +66,7 @@ const fileHandler = (file) => {
     let imgURL = reader.result;
     preview1.src = imgURL;
     preview2.src = imgURL;
+    preview1.style.display = "block";
     btns.style.display = "flex";
     uploadIcon.style.display = "none";
     paraDrag.style.display = "none";
